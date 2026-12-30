@@ -4,6 +4,7 @@
 > 本目录是 v3 的可交付、可运行版本：核心引擎 C++（手机端跑 wasm）+ 单文件手机网页，离线可用。
 >
 > **已上线（线上分享链接）**：https://captain-console-v2.app.workbuddy.host/?sharecode=T4ON6GAW2V （静态单页；与本地同一份单文件，多一行匿名访问统计 `<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js">`）。
+> **GitHub（私有仓库）**：https://github.com/mkeavan785-sudo/captain-console-v2 —— 源码 + 知识包 + 成品 `dist/` + 文档，对应提交 `6c724c1`（`dist` 成品与本地交付逐字节一致，MD5 `02a5dc22a5650fb09a3f2c13ff174195`）。
 > **状态说明**：线上当前是第十轮版（103 项断言那一版）；本目录最新成品（2,250,063 字节，含「点空白返回上一级」补丁）已就绪，等确认后覆盖同步到同一链接。
 
 ## 一、这一轮按反馈改了什么
