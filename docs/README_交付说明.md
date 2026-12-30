@@ -4,7 +4,8 @@
 > 本目录是 v3 的可交付、可运行版本：核心引擎 C++（手机端跑 wasm）+ 单文件手机网页，离线可用。
 >
 > **已上线（线上分享链接）**：https://captain-console-v2.app.workbuddy.host/?sharecode=T4ON6GAW2V （静态单页；与本地同一份单文件，多一行匿名访问统计 `<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js">`）。
-> **GitHub（私有仓库）**：https://github.com/mkeavan785-sudo/captain-console-v2 —— 源码 + 知识包 + 成品 `dist/` + 文档，代码与成品提交 `6c724c1`，文档更新见 `main` 最新（`dist` 成品与本地交付逐字节一致，MD5 `02a5dc22a5650fb09a3f2c13ff174195`）。
+> **GitHub Pages（直连备用，国内用）**：https://mkeavan785-sudo.github.io/captain-console-v2/ —— 仓库改为 public 以启用 Pages，根目录 `index.html` 与成品逐字节一致。
+> **GitHub 仓库（public，用于 Pages）**：https://github.com/mkeavan785-sudo/captain-console-v2 —— 源码 + 知识包 + 成品 `dist/` + 文档，代码与成品提交 `6c724c1`，文档更新见 `main` 最新（`dist` 成品与本地交付逐字节一致，MD5 `02a5dc22a5650fb09a3f2c13ff174195`）。
 > **状态说明**：线上已同步为最新版（2,250,063 字节 / MD5 `02a5dc22a5650fb09a3f2c13ff174195`，含「点空白返回上一级」补丁，107 项断言）。覆盖的只是 V2 自己的应用 `captain-console-v2`（发布目录 `release\`）；V1（`supervisor-assistant` 仓库与 V1 线上版）未触碰。
 
 ## 一、这一轮按反馈改了什么

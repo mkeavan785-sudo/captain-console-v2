@@ -3,7 +3,8 @@
 > 立体库货架安装一线队长的手机端辅助系统：**十字双滑轴主屏（横轴 30 道工序 × 竖轴今天时刻）+ 规则引擎（C++ → wasm）+ 单文件离线网页**。
 > 规则引擎为主，数值一律标「参考」；联网大模型只负责“听懂问句”，不产出任何数值，失败自动回退离线规则。
 
-**线上访问**：https://captain-console-v2.app.workbuddy.host/?sharecode=T4ON6GAW2V
+**GitHub Pages（国内直连）**：https://mkeavan785-sudo.github.io/captain-console-v2/
+**WorkBuddy 线上**：https://captain-console-v2.app.workbuddy.host/?sharecode=T4ON6GAW2V
 （静态单页；数据只存在各自设备 `localStorage`，不上传）
 
 ## 亮点
@@ -27,6 +28,7 @@ web/        页面骨架 / 样式 / 交互：index.html、app.css、app.js
 data/       知识包 knowledge.json（30 工序 + 8 国 locales + V1 资产 + 46 张配图）与示例画像/状态
 tools/      build_web.py（合成单文件）、flow.js（端到端自动测试）、V1 资产抽取与注入脚本
 dist/       成品单文件：队长辅助系统-第二代.html（双击即用，离线可用）
+index.html  GitHub Pages 入口（与 dist 成品逐字节一致）
 docs/       交付说明、核验清单、代表截图
 build.sh    一键编译原生 exe + wasm → 再打包单文件
 ```
@@ -73,7 +75,7 @@ node tools/flow.js                                        # 端到端自动测�
 
 ## 说明与局限
 
-- **私有仓库**：知识包含内部作业指导书摘录、46 张 V1 工具卡配图与项目资料，请勿直接转为公开。
+- **仓库为 public（为了启用 GitHub Pages）**：知识包含内部作业指导书摘录、46 张 V1 工具卡配图与项目资料，现已公开可见；如需收回请把仓库改回私有（Pages 同时下线）。
 - 本机用 `file://` 打开即可离线使用；数据只存该设备浏览器 `localStorage`（键 `cc3.v1`），无服务端、无账号。
 - 未包含：PWA / Service Worker 离线壳、可编辑的在线知识库后台、真机触摸的“滑动停手”误触实测、320 宽以下适配。
 - 实时时钟跨时段提示、联网大模型与当地语言翻译：逻辑已实现并有配置界面，但后者需自备 OpenAI 兼容接口的地址/模型/密钥；无密钥时自动回退离线规则。
