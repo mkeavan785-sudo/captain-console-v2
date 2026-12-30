@@ -4,8 +4,8 @@
 > 本目录是 v3 的可交付、可运行版本：核心引擎 C++（手机端跑 wasm）+ 单文件手机网页，离线可用。
 >
 > **已上线（线上分享链接）**：https://captain-console-v2.app.workbuddy.host/?sharecode=T4ON6GAW2V （静态单页；与本地同一份单文件，多一行匿名访问统计 `<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js">`）。
-> **GitHub（私有仓库）**：https://github.com/mkeavan785-sudo/captain-console-v2 —— 源码 + 知识包 + 成品 `dist/` + 文档，对应提交 `6c724c1`（`dist` 成品与本地交付逐字节一致，MD5 `02a5dc22a5650fb09a3f2c13ff174195`）。
-> **状态说明**：线上当前是第十轮版（103 项断言那一版）；本目录最新成品（2,250,063 字节，含「点空白返回上一级」补丁）已就绪，等确认后覆盖同步到同一链接。
+> **GitHub（私有仓库）**：https://github.com/mkeavan785-sudo/captain-console-v2 —— 源码 + 知识包 + 成品 `dist/` + 文档，代码与成品提交 `6c724c1`，文档更新见 `main` 最新（`dist` 成品与本地交付逐字节一致，MD5 `02a5dc22a5650fb09a3f2c13ff174195`）。
+> **状态说明**：线上已同步为最新版（2,250,063 字节 / MD5 `02a5dc22a5650fb09a3f2c13ff174195`，含「点空白返回上一级」补丁，107 项断言）。覆盖的只是 V2 自己的应用 `captain-console-v2`（发布目录 `release\`）；V1（`supervisor-assistant` 仓库与 V1 线上版）未触碰。
 
 ## 一、这一轮按反馈改了什么
 
@@ -34,7 +34,7 @@
 
 | 文件 | 说明 |
 |---|---|
-| `队长辅助系统-第二代.html` | **成品（即线上版）**：单文件 **2,250,063 字节（约 2.25 MB）**，MD5 `02a5dc22a5650fb09a3f2c13ff174195`；wasm、知识包（含 46 张配图）、样式与脚本全内嵌，`file://` 双击即可，离线可用；`<head>` 内多一行访问统计脚本（无网时静默失败，不影响离线使用） |
+| `队长辅助系统-第二代.html` | **成品（即线上版，已同步）**：单文件 **2,250,063 字节（约 2.25 MB）**，MD5 `02a5dc22a5650fb09a3f2c13ff174195`；wasm、知识包（含 46 张配图）、样式与脚本全内嵌，`file://` 双击即可，离线可用；`<head>` 内多一行访问统计脚本（无网时静默失败，不影响离线使用） |
 | `截图\` | **53 张**：4 步捏脸（含交付底账、固定时刻）、**首次点亮引导 7 步（05a_tour_1 / 05a_tour_2 / 05a_tour_4 / 10_3_blank_up、10_4_blank_home、05a_tour_6、05c_tour_replay、05c_tour_next）**、夜间首页、折叠菜单、横拖/竖拖、格卡与异常、整屏知识视图（三种排列 / 3 级重点页 / 展开完整 / 导图 / 格卡 / 底账）、V1 工具卡组带配图、检测卡、旋钮 6 级风与 2℃、底账/大脑、**直接说直达（14_ask_direct、15_ask_adjust、15b_ask_tool_jump 跳 3 级工具卡、14b_ask_repick 换个情况）**、全部卡、风险直答、早会直答、框架外、360 小屏、桌面、**白天首页 / 白天点亮引导（22b_day_tour_1、22c_day_tour_2）/ 白天知识视图 / 白天 3 级 / 白天展开 / 白天桌面** |
 | `源码\src\captain_engine.hpp` | C++17 规则引擎（原生 exe 与 wasm 同一源码）：横轴 30 工序、V1 工具卡（含 img）、交付倒计时、时段引导 `cellGuide`、旋钮 `tune`、卡片 `cards` 等（本轮未改引擎） |
 | `源码\src\main.cpp`、`wasm_entry.cpp` | 28 项原生自检；wasm 入口 `_cc_init/_cc_run/_cc_free` |
