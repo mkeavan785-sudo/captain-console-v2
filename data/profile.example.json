@@ -1,0 +1,44 @@
+{
+  "_note": "项目画像样例（v0.1）。首次进入只需填 project.name / geo.country / project.client / project.type / crew.size+languages / schedule.start+end 六项，其余可由“选一带串”带出或按需追问。",
+  "schema": "captain-copilot/profile@0.1",
+  "project": {
+    "name": "湖州某立体库项目",
+    "code": "HZ-2026-07",
+    "client": "客户方名称",
+    "role": "分包（安装）",
+    "type": "立体库货架安装"
+  },
+  "geo": {
+    "country": "CN",
+    "region": "浙江湖州",
+    "site": "indoor",
+    "timezone": 8,
+    "voltage": "220V/50Hz"
+  },
+  "climate": {
+    "season": "winter",
+    "tempC": [-2, 8],
+    "rainSeason": false
+  },
+  "standards": {
+    "system": "GB",
+    "list": ["GB/T 25800-2023", "GB 50205-2020", "JGJ 276-2012", "JGJ 80-2016"]
+  },
+  "crew": {
+    "size": 12,
+    "nationalities": ["CN"],
+    "languages": ["zh"],
+    "certs": {"登高": 5, "叉车": 1, "吊装指挥": 1, "焊工": 2},
+    "experience": "new"
+  },
+  "schedule": {
+    "start": "2026-12-01",
+    "end": "2027-03-31",
+    "shift": [{"from": "07:00", "to": "11:30"}, {"from": "12:30", "to": "17:30"}],
+    "holidays": ["2027-01-01"]
+  },
+  "materials": {"sourcing": "local", "customsDays": 0},
+  "habits": {"orderOverrides": []},
+  "captain": {"name": "队长", "mode": "new"},
+  "brain": {"mode": "rule", "endpoint": ""}
+}

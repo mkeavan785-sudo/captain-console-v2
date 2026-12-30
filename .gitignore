@@ -1,0 +1,7 @@
+out/
+bin/
+flow_out.txt
+node_modules/
+shots/
+release/
+.DS_Store

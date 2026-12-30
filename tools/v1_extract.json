@@ -1,0 +1,1913 @@
+{
+ "tools": [
+  {
+   "n": 1,
+   "name": "Electronic Theodolite",
+   "desc": "电子经纬仪 · DT-02 CLASS · 2″ ANGULAR ACCURACY",
+   "cls": "MEASURING INSTRUMENT专业仪器",
+   "tool": false,
+   "use": "APPLICATION Column plumb verification · Axis layout & alignment · Rail straightness check\n    用途：立柱垂直度校核 · 轴线放线定位 · 轨道直线度检查",
+   "warn": "!\n    Confirm the calibration label is valid before ANY measurement — expired instruments are prohibited.\n      使用前确认校正合格标签在有效期内，超期禁用。",
+   "specs": [
+    {
+     "k": "Angular Accuracy",
+     "zh": "测角精度",
+     "v": "2″ Intuitive: at 328 ft (100 m), deviation ≈ 0.04″ (1 mm)"
+    },
+    {
+     "k": "Least Reading",
+     "zh": "最小读数",
+     "v": "1″ / 5″ selectable 可选"
+    },
+    {
+     "k": "Telescope",
+     "zh": "望远镜",
+     "v": "30× erect image · aperture 1.77″ (45 mm)"
+    },
+    {
+     "k": "Shortest Focus",
+     "zh": "最短视距",
+     "v": "3.94 ft (1.2 m)"
+    },
+    {
+     "k": "Compensator",
+     "zh": "自动补偿",
+     "v": "Electronic ±3′~±4′ compensation accuracy 1″"
+    },
+    {
+     "k": "Laser Plummet",
+     "zh": "激光对中",
+     "v": "±0.059″ (1.5 mm) @ 4.92 ft (1.5 m)"
+    },
+    {
+     "k": "Operating Temp.",
+     "zh": "工作温度",
+     "v": "-4℉ ~ 122℉ (-20℃ ~ 50℃)"
+    },
+    {
+     "k": "Operating Time",
+     "zh": "连续工作",
+     "v": "8~10 h (rechargeable battery 充电电池)"
+    },
+    {
+     "k": "Weight",
+     "zh": "整机重量",
+     "v": "9.5 ~ 11.5 lbs (4.3 ~ 5.2 kg)"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Measuring Tape",
+   "desc": "钢卷尺 · CLASS Ⅱ · 16.4 ft (5 m)",
+   "cls": "HAND TOOL手持工具",
+   "tool": false,
+   "use": "APPLICATION Rail-gauge re-check · Layout marking · Position marking · Material dimension check\n    用途：轨距复核 · 安装划线 · 孔位定位标记 · 物料尺寸核对",
+   "warn": "!\n    Keep the blade straight and taut — do not twist. Guide the blade while retracting; pinch hazard.\n      测量时保持尺带平直张紧，防止扭曲折断；回收时控制回速，防止端钩夹手。",
+   "specs": [
+    {
+     "k": "Range",
+     "zh": "量程",
+     "v": "16.4 ft (5 m) ≈ 196.9 in"
+    },
+    {
+     "k": "Graduation",
+     "zh": "最小刻度",
+     "v": "1/16″ imperial / 1 mm metric"
+    },
+    {
+     "k": "Accuracy Class",
+     "zh": "精度等级",
+     "v": "Class Ⅱ (per verification certificate 以检定证书为准)"
+    },
+    {
+     "k": "Blade Width",
+     "zh": "尺带宽度",
+     "v": "1″ (25 mm)"
+    },
+    {
+     "k": "Blade Material",
+     "zh": "尺带材质",
+     "v": "Steel · nylon coating 耐磨防锈"
+    },
+    {
+     "k": "Case",
+     "zh": "外壳",
+     "v": "ABS + rubber overmold (drop-resistant 防摔)"
+    },
+    {
+     "k": "End Hook",
+     "zh": "端钩设计",
+     "v": "Floating hook (inside/outside measurement compensated 内外侧两用补偿)"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Industrial Permanent Marker",
+   "desc": "工业记号笔 · OIL-BASED · QUICK-DRY · WATERPROOF",
+   "cls": "HAND TOOL手持工具",
+   "tool": false,
+   "use": "APPLICATION Bolt-hole marking · Lift-point numbering · No-strike zone marking · Rejected-hole marking\n    用途：螺栓孔位标记 · 吊点编号标识 · 禁止敲击区标注 · 错误孔位废弃标记",
+   "warn": "!\n    Do NOT mark on rail sliding or friction surfaces. Remove all marks after final acceptance.\n      严禁在轨道摩擦面、滑动接触面做标记；验收后按规范清理残余标记。",
+   "specs": [
+    {
+     "k": "Ink Type",
+     "zh": "墨水类型",
+     "v": "Oil-based permanent (quick-dry · waterproof · abrasion-resistant 快干防水耐摩擦)"
+    },
+    {
+     "k": "Tip Size",
+     "zh": "笔尖规格",
+     "v": "Chisel 0.08″~0.12″ (2~3 mm) / fine 0.04″ (1 mm)"
+    },
+    {
+     "k": "Color Coding",
+     "zh": "颜色分工",
+     "v": "Black = hole positions Red = warning / no-strike zones · White = dark surfaces（黑=孔位 · 红=禁止敲击区 · 白=深色构件）"
+    },
+    {
+     "k": "Surfaces",
+     "zh": "适用材质",
+     "v": "Steel · galvanized · concrete slab"
+    },
+    {
+     "k": "Writing Angle",
+     "zh": "书写角度",
+     "v": "Any angle (valve-action tip 按压笔尖即出墨)"
+    },
+    {
+     "k": "Example Spec",
+     "zh": "规格示例",
+     "v": "Deli S567 White (equivalents acceptable, per site procurement 同规格均可)"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Chalk Line Reel",
+   "desc": "墨斗 · AUTO-RETRACT · 98 ft (30 m)",
+   "cls": "HAND TOOL手持工具",
+   "tool": false,
+   "use": "APPLICATION Floor axis layout · Long straight-line marking · Column base layout lines\n    用途：地坪轴线放线 · 长距离直线标记 · 柱底脚定位线",
+   "warn": "!\n    Two-person snap-line operation: hold taut, lift vertically, release. Wear eye protection — line whip hazard. Never snap on rail sliding surfaces.\n      弹线须两人配合：拉紧后垂直提起释放；佩戴护目镜防止线体回弹伤眼；严禁在轨道滑动面弹线。",
+   "specs": [
+    {
+     "k": "Line Length",
+     "zh": "墨线长度",
+     "v": "98 ft (30 m)"
+    },
+    {
+     "k": "Line Diameter",
+     "zh": "线径",
+     "v": "0.02″ (0.5 mm)"
+    },
+    {
+     "k": "Ink / Chalk",
+     "zh": "墨水类型",
+     "v": "Oil-based ink or chalk (quick-dry · waterproof 快干防水)"
+    },
+    {
+     "k": "Body",
+     "zh": "斗体",
+     "v": "ABS + steel crank handle 钢制摇柄"
+    },
+    {
+     "k": "Retract",
+     "zh": "收线方式",
+     "v": "Auto-retract reel (tangle-free 自动复位收线)"
+    },
+    {
+     "k": "Tip",
+     "zh": "线锥",
+     "v": "Solid steel plumb tip (vertical line positioning 垂直吊线定位)"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Nylon Layout Line (Fish Line)",
+   "desc": "鱼线 · 0.012″~0.02″ MONOFILAMENT",
+   "cls": "HAND TOOL手持工具",
+   "tool": false,
+   "use": "APPLICATION Main-rail straightness datum (fish-line method) · Long-span alignment baseline\n    用途：主轨直线度校准基准线（鱼线测量法）· 长距离对齐基准",
+   "warn": "!\n    Wear gloves when tensioning — fine-line cut hazard. Never touch or disturb the datum line during adjustment; re-set and re-check if displaced.\n      张紧与收线时佩戴手套防止割手；调整中严禁触碰基准线；基准线一旦移位须重新拉设校核。",
+   "specs": [
+    {
+     "k": "Diameter",
+     "zh": "线径",
+     "v": "0.012″ ~ 0.02″ (0.3 ~ 0.5 mm)"
+    },
+    {
+     "k": "Tensile Strength",
+     "zh": "拉力",
+     "v": "11 ~ 22 lbs (5 ~ 10 kg)"
+    },
+    {
+     "k": "Length",
+     "zh": "长度",
+     "v": "164 ~ 328 ft (50 ~ 100 m)"
+    },
+    {
+     "k": "Material",
+     "zh": "材质",
+     "v": "Nylon monofilament (low-stretch, stable under tension 低延展)"
+    },
+    {
+     "k": "Color",
+     "zh": "颜色",
+     "v": "White / transparent (high visibility 远距对线清晰)"
+    },
+    {
+     "k": "Spool",
+     "zh": "卷装",
+     "v": "Cone winder (tangle-free draw-off 塔式线轴)"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Steel Rule",
+   "desc": "钢直尺 · 11.8″ (300 mm) · GROUND STRAIGHT EDGE",
+   "cls": "MEASURING INSTRUMENT专业仪器",
+   "tool": false,
+   "use": "APPLICATION Rail-joint height-difference check (≤ 0.04″ / 1 mm) · Short-distance marking guide · Feeler-gauge flatness check\n    用途：子轨接缝高低差检查（≤1 mm）· 短距划线靠尺 · 配合塞尺测量平直度",
+   "warn": "!\n    Sharp edges — wear gloves. Replace immediately if bent or dented. Never use as a pry bar.\n      尺缘锋利，取用时佩戴手套防割手；磕碰变形立即更换；严禁当撬棍使用。",
+   "specs": [
+    {
+     "k": "Length",
+     "zh": "规格",
+     "v": "11.8″ (300 mm) 6″ / 19.7″ (150 / 500 mm) optional 可选"
+    },
+    {
+     "k": "Graduation",
+     "zh": "最小刻度",
+     "v": "0.5 mm / 1 mm metric (imperial-graduated rules per procurement 英制刻度以采购为准)"
+    },
+    {
+     "k": "Material",
+     "zh": "材质",
+     "v": "Stainless steel · ground straight edge 研磨直边"
+    },
+    {
+     "k": "Marking",
+     "zh": "刻度工艺",
+     "v": "Etched, wear-resistant 蚀刻防磨"
+    },
+    {
+     "k": "Hanging Hole",
+     "zh": "悬挂孔",
+     "v": "For positioning & storage 定位与收纳"
+    },
+    {
+     "k": "Straight Edge",
+     "zh": "直边功能",
+     "v": "With feeler gauges for flatness check 配合塞尺检查平直度"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Webbing Sling",
+   "desc": "扁平吊装带 · EN 1492-1 COLOR-CODED WLL",
+   "cls": "RIGGING GEAR吊装索具",
+   "tool": false,
+   "use": "APPLICATION Rack panel & track hoisting at designated lifting points\n    用途：货架片·转换轨在指定吊点的吊挂（配合吊点图使用）",
+   "warn": "!\n    Inspect before EVERY use — cuts, abrasion, stitching damage or chemical attack = remove from service (OSHA 1926.251). Never knot, twist or exceed color-coded WLL. Protect from sharp edges.\n      每次使用前检查：割口·磨损·缝线损伤·化学腐蚀任一项即报废；严禁打结扭曲、严禁超载；尖锐棱边加护角。",
+   "specs": [
+    {
+     "k": "Color Code (WLL)",
+     "zh": "色标承载",
+     "v": "Violet 2,200 lbs (1 t) · Green 4,400 lbs (2 t) · Yellow 6,600 lbs (3 t)Grey 8,800 lbs (4 t) · Red 11,000 lbs (5 t) · 以吊带标签为准"
+    },
+    {
+     "k": "Safety Factor",
+     "zh": "安全系数",
+     "v": "7 : 1 (breaking load ≥ 7 × WLL)"
+    },
+    {
+     "k": "Hitch Factor",
+     "zh": "吊挂系数",
+     "v": "Straight 1.0 · Choker 0.8 · Basket 2.0夹角45°~60°须按角度系数折减"
+    },
+    {
+     "k": "Material",
+     "zh": "材质",
+     "v": "100% polyester (PES) 低延伸"
+    },
+    {
+     "k": "Working Temp.",
+     "zh": "工作温度",
+     "v": "-40℉ ~ 212℉ (-40℃ ~ 100℃)"
+    },
+    {
+     "k": "Capacity Stripes",
+     "zh": "黑条纹数",
+     "v": "1 stripe = 1 t ( secondary verification 第二重核验 )"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Bow Shackle",
+   "desc": "弓形卸扣 · FORGED ALLOY STEEL · WLL STAMPED",
+   "cls": "RIGGING GEAR吊装索具",
+   "tool": false,
+   "use": "APPLICATION Sling-to-lifting-point connection · rigging assembly\n    用途：吊装带与吊点连接 · 索具组合",
+   "warn": "!\n    Pin must be fully seated. Never apply side loads. Never substitute ordinary bolts for pins. Inspect for wear, deformation or cracks before each use.\n      销轴必须完全旋入到位；严禁侧向受力；严禁用普通螺栓代替销轴；每次使用前检查磨损·变形·裂纹。",
+   "specs": [
+    {
+     "k": "WLL",
+     "zh": "工作载荷",
+     "v": "2,400 ~ 21,000 lbs (1.1 ~ 9.5 t) 以本体钢印为准（图示 3¼T / 6½T）"
+    },
+    {
+     "k": "Pin Type",
+     "zh": "销轴类型",
+     "v": "Screw pin 螺纹销 / safety bolt pin 安全销（长期固定用）"
+    },
+    {
+     "k": "Material",
+     "zh": "材质",
+     "v": "Forged alloy steel · galvanized 合金钢锻造镀锌"
+    },
+    {
+     "k": "Marking",
+     "zh": "本体标识",
+     "v": "Forged WLL + CE + batch no. (traceable 可追溯)"
+    },
+    {
+     "k": "Pin Size",
+     "zh": "销径",
+     "v": "1/2″ ~ 1″ (M12 ~ M24)"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "name": "Truck Crane",
+   "desc": "汽车吊 · SELECT BY LOAD CHART 按载荷曲线选型",
+   "cls": "LIFTING MACHINE起重机械",
+   "tool": false,
+   "use": "APPLICATION Rack panel hoisting · track component hoisting\n    用途：货架片吊装 · 转换轨/主轨构件吊装",
+   "warn": "!\n    Verify the load chart (radius–boom–capacity) before every lift. Stop at Beaufort 6 wind (≥10.8 m/s / 35 ft/s). One voice — the signal person only.\n      每次吊装前核对载荷曲线表（半径-臂长-起重量）；六级风（≥10.8 m/s）停止作业；信号员单一指挥。",
+   "specs": [
+    {
+     "k": "Rated Capacity",
+     "zh": "额定吨位",
+     "v": "8 t class 17,600 lbs · boom ≈ 84 ft (25.6 m)25 t class 55,100 lbs · boom 112~138 ft (34~42 m)"
+    },
+    {
+     "k": "Radius Derating",
+     "zh": "幅度衰减",
+     "v": "25 t @ 46 ft (14 m) radius ≈ only 11,000~15,400 lbs (5~7 t)"
+    },
+    {
+     "k": "Usage Limit",
+     "zh": "使用上限",
+     "v": "≤ 75%~80% of chart value含吊索具自重 440~1,760 lbs (200~800 kg)"
+    },
+    {
+     "k": "Lift Height",
+     "zh": "作业高度",
+     "v": "8 t: ≈ 69 ft (21 m) · 25 t: ≥ 98 ft (30 m)"
+    },
+    {
+     "k": "Outriggers",
+     "zh": "支腿",
+     "v": "Fully extended + pads, machine level 支腿全伸＋垫板，机身调平"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "name": "Forklift",
+   "desc": "平衡重叉车 · COUNTERBALANCE · 载荷中心 500 mm",
+   "cls": "LIFTING MACHINE起重机械",
+   "tool": false,
+   "use": "APPLICATION Ground transport of rack components · material staging support\n    用途：货架构件地面转运 · 物料上架辅助 · 配合吊装倒运",
+   "warn": "!\n    Never overload or offset-load. No travelling with elevated forks. Nobody under raised forks.\n      严禁超载偏载；严禁货叉升高行驶；货叉下方严禁站人。",
+   "specs": [
+    {
+     "k": "Rated Capacity",
+     "zh": "额定起重量",
+     "v": "3,300 ~ 7,700 lbs (1.5 ~ 3.5 t) @ 19.7″ (500 mm) load centre 载荷中心"
+    },
+    {
+     "k": "Fork Size",
+     "zh": "货叉规格",
+     "v": "Length 36.2″ / 42.1″ / 48″ (920 / 1070 / 1220 mm)width 3.9″~5.1″ (100~130 mm)"
+    },
+    {
+     "k": "Lift Height",
+     "zh": "起升高度",
+     "v": "9.8 ~ 19.7 ft (3 ~ 6 m)"
+    },
+    {
+     "k": "Derating",
+     "zh": "折减原则",
+     "v": "Beyond load centre 19.7″ (500 mm) → derate per manual载荷中心外移须按手册折减"
+    },
+    {
+     "k": "Operator",
+     "zh": "操作资质",
+     "v": "Licensed only 持证驾驶"
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "name": "Guy Rope (Wire Rope)",
+   "desc": "缆风绳 · 6×19+FC GALVANIZED 镀锌钢丝绳",
+   "cls": "RIGGING GEAR吊装索具",
+   "tool": false,
+   "use": "APPLICATION Temporary stabilising of erected columns & large components\n    用途：立柱/大型构件起吊后临时稳定 · 临时锚定",
+   "warn": "!\n    Replace immediately if broken wires, corrosion or flattening exceed limits. Anchors must be secure before loading. Never tie to unreliable structures.\n      断丝·锈蚀·压扁超标立即更换；地锚连接牢固后方可受力；严禁系挂于不可靠构筑物。",
+   "specs": [
+    {
+     "k": "Structure",
+     "zh": "结构",
+     "v": "6×19+FC galvanized (breaker of strands visible 目视断丝检查便利)"
+    },
+    {
+     "k": "Diameter",
+     "zh": "直径",
+     "v": "1/4″ ~ 5/16″ (6 ~ 8 mm) typical"
+    },
+    {
+     "k": "Safety Factor",
+     "zh": "安全系数",
+     "v": "≥ 3.5 (guy rope service 缆风绳用途)"
+    },
+    {
+     "k": "Tensioning",
+     "zh": "张紧方式",
+     "v": "Turnbuckle 花篮螺栓 / ratchet puller 紧绳器"
+    },
+    {
+     "k": "Termination",
+     "zh": "端部处理",
+     "v": "Thimble + wire rope clips 绳套＋绳夹 破断拉力以质保书为准"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "name": "Tag Line",
+   "desc": "牵引绳（溜绳）· NYLON BRAIDED 尼龙编织",
+   "cls": "RIGGING GEAR吊装索具",
+   "tool": false,
+   "use": "APPLICATION Rotation & swing control of suspended load\n    用途：控制负载旋转与摆动，保持吊装姿态稳定",
+   "warn": "!\n    Stand outside the swing radius. Never wrap the rope around hands or body. Follow the signal person only.\n      持绳人站位于负载回转半径外；严禁将绳缠绕手上或身体；听从信号员统一指挥。",
+   "specs": [
+    {
+     "k": "Diameter",
+     "zh": "直径",
+     "v": "9/16″ ~ 3/4″ (14 ~ 20 mm)"
+    },
+    {
+     "k": "Material",
+     "zh": "材质",
+     "v": "Nylon / polyester braided (soft, abrasion-resistant 柔软耐磨)"
+    },
+    {
+     "k": "Length",
+     "zh": "长度",
+     "v": "≥ 1.5 × max lift height (≥1.5倍最大起吊高度)"
+    },
+    {
+     "k": "Termination",
+     "zh": "端部",
+     "v": "Spliced eyes 双端预编套环"
+    },
+    {
+     "k": "Crew",
+     "zh": "持绳人",
+     "v": "2 ground guides 两侧地面引导员（见PERSONNEL 02）"
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "name": "Electric Impact Wrench",
+   "desc": "电动扳手 · BRUSHLESS 无刷锂电",
+   "cls": "POWER TOOL电动工具",
+   "tool": false,
+   "use": "APPLICATION Snug & pre-tightening during component pre-assembly\n    用途：构件预组装螺栓初拧与普拧",
+   "warn": "!\n    Pre-tightening ONLY — final tightening must be verified with a preset torque wrench per drawing values.\n      电动扳手仅作初拧；终拧必须用预置式扭力扳手按图纸扭矩复核锁紧。",
+   "specs": [
+    {
+     "k": "Max Torque",
+     "zh": "最大扭矩",
+     "v": "221 ~ 738 ft-lbs (300 ~ 1,000 N·m) 常用锂电级机型"
+    },
+    {
+     "k": "Square Drive",
+     "zh": "方头",
+     "v": "1/2″ (12.7 mm) / 3/4″ (19 mm)"
+    },
+    {
+     "k": "Bolt Range",
+     "zh": "适用螺栓",
+     "v": "M12 ~ M24"
+    },
+    {
+     "k": "Battery",
+     "zh": "电池",
+     "v": "20 V · 4.0 ~ 6.0 Ah lithium-ion"
+    },
+    {
+     "k": "Speed",
+     "zh": "调速",
+     "v": "Variable-speed trigger + F/R switch 无级变速·正反转"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "name": "Bungee Tie-Down Hook",
+   "desc": "工地橡皮筋卡扣 · TEMPORARY FIXING ONLY 仅限临时固定",
+   "cls": "HAND TOOL手持工具",
+   "tool": false,
+   "use": "APPLICATION Securing tag-line tails · barrier tape fixing · light accessory bundling\n    用途：溜绳余端临时盘固 · 警戒带固定 · 轻型辅件临时捆扎",
+   "warn": "!\n    NEVER for load bearing, lifting or fall protection — temporary fixing only. Recoil eye-injury risk: release away from people.\n      严禁承载、吊挂或人员防坠——仅作临时固定；释放时避开人员方向，防止弹射伤眼。",
+   "specs": [
+    {
+     "k": "Length",
+     "zh": "常用长度",
+     "v": "16″ ~ 39″ (400 ~ 1,000 mm)"
+    },
+    {
+     "k": "Core",
+     "zh": "结构",
+     "v": "Multi-strand latex elastic core 多股乳胶弹力芯＋涤纶编织外皮"
+    },
+    {
+     "k": "Ends",
+     "zh": "端部",
+     "v": "Steel wire hooks 双钩 (spring-locked 弹簧锁紧圈)"
+    },
+    {
+     "k": "Duty",
+     "zh": "用途等级",
+     "v": "TEMPORARY FIXING ONLY 仅限临时固定，零承载"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "name": "Scissor Lift",
+   "desc": "剪叉式高空作业车 · e.g. JCPT1008AC（以现场机型为准）",
+   "cls": "LIFTING MACHINE起重机械",
+   "tool": false,
+   "use": "APPLICATION Elevated receiving & fit-up · beam / horizontal brace / sub-rail / transfer-track installation\n    用途：高空接货对接 · 横梁/水平拉杆/子轨/转换轨安装 · 物料举升",
+   "warn": "!\n    Platform load = persons + tools + materials — never exceed the nameplate rating. Max 0.5 mph (0.8 km/h) while elevated. No operation on soft ground or beyond permitted slope.\n      平台载荷＝人员＋工具＋物料总重，严禁超铭牌载荷；起升状态行驶≤0.8 km/h；地面松软或坡度超限禁止作业。",
+   "specs": [
+    {
+     "k": "Working Height",
+     "zh": "工作高度",
+     "v": "19.7 ~ 52.5 ft (6 ~ 16 m) 机型段 · JCPT1008AC: 32 ft 10 in (10 m)"
+    },
+    {
+     "k": "Safe Working Load",
+     "zh": "安全工作载荷",
+     "v": "510 ~ 1,100 lbs (230 ~ 500 kg) 以设备铭牌为准"
+    },
+    {
+     "k": "Extension Deck",
+     "zh": "延伸平台载荷",
+     "v": "249 lbs (113 kg) JCPT1008AC"
+    },
+    {
+     "k": "Max Persons",
+     "zh": "限载人数",
+     "v": "2 (indoor 室内)"
+    },
+    {
+     "k": "Drive Elevated",
+     "zh": "起升行驶",
+     "v": "≤ 0.5 mph (0.8 km/h)"
+    },
+    {
+     "k": "Gradeability",
+     "zh": "爬坡能力",
+     "v": "25%"
+    },
+    {
+     "k": "Fall Protection",
+     "zh": "防坠落",
+     "v": "Compliant guardrails suffice harness to manufacturer anchors if required (OSHA 1926.453)"
+    }
+   ]
+  },
+  {
+   "n": 16,
+   "name": "Spirit Level",
+   "desc": "水平尺 · BOX-BEAM 铝合金箱式",
+   "cls": "MEASURING INSTRUMENT测量器具",
+   "tool": false,
+   "use": "APPLICATION Base-plate left/right leveling (flip test) · Rack level re-check · Bracket & shelf height spot check\n    用途：底板左右调平（掉头校验）· 货架水平复测 · 牛腿/层板高度抽检",
+   "warn": "!\n    Flip test before EVERY use — the reading must be identical both ways; if not, clean the base or replace the level. Never use as a hammer or scraper.\n      每次使用前做掉头校验——两次读数须一致，不一致先清理基面或更换；严禁当锤子或刮刀使用。",
+   "specs": [
+    {
+     "k": "Lengths",
+     "zh": "规格长度",
+     "v": "12″ / 24″ / 48″ (300 / 600 / 1200 mm)"
+    },
+    {
+     "k": "Vial Accuracy",
+     "zh": "水准泡精度",
+     "v": "0.0005″/″ (0.5 mm/m) precision grade 精密级 0.2 mm/m"
+    },
+    {
+     "k": "Project Standard",
+     "zh": "项目标配",
+     "v": "SEIKO GWP-91-6A 12″ (300 mm) (per WI §5.29 按检测规范)"
+    },
+    {
+     "k": "Vials",
+     "zh": "水准泡数量",
+     "v": "3 vials (level 水平 / plumb 垂直 / 45°)"
+    },
+    {
+     "k": "Frame",
+     "zh": "尺体",
+     "v": "Aluminum box-beam, milled base (铝合金箱式·铣削基面) · 0.55 lb (0.25 kg) @ 12″"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "name": "Rubber Mallet",
+   "desc": "橡皮锤 · DOUBLE-FACE 双面",
+   "cls": "HAND TOOL手动工具",
+   "tool": false,
+   "use": "APPLICATION Rail & clamp-seat gentle tapping · Frame nudging during alignment · Panel / connector seating\n    用途：地轨与夹紧座轻敲就位 · 校准调整时微移货架片 · 层板/连接件敲装",
+   "warn": "!\n    RUBBER mallet only on coated / galvanized parts — steel hammers are FORBIDDEN (coating damage causes rust; direct hammering deforms the rail and affects stacker running).\n      涂层/镀锌件只允许橡皮锤——严禁铁锤（破坏涂层致锈蚀；直接敲打导轨会变形，影响堆垛机运行）。",
+   "specs": [
+    {
+     "k": "Head",
+     "zh": "锤头",
+     "v": "Rubber — soft white / hard black (橡皮软面/硬面)"
+    },
+    {
+     "k": "Head Diameter",
+     "zh": "锤头直径",
+     "v": "1.9″ ~ 2.4″ (48 ~ 60 mm)"
+    },
+    {
+     "k": "Weight",
+     "zh": "重量",
+     "v": "16 oz / 24 oz (450 / 680 g)"
+    },
+    {
+     "k": "Handle",
+     "zh": "手柄",
+     "v": "Hardwood / fiberglass, anti-slip grip (木柄/玻纤柄·防滑)"
+    },
+    {
+     "k": "Face Property",
+     "zh": "锤面特性",
+     "v": "Non-marring, rebound-dampening (不伤涂层·减震回弹)"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "name": "Feeler Gauge",
+   "desc": "塞尺 · FAN-TYPE 扇形片组",
+   "cls": "MEASURING INSTRUMENT测量器具",
+   "tool": false,
+   "use": "APPLICATION Rail-joint depression check with 1 m straight edge — e.g. 0.3 mm enters & 0.4 mm does not → gap 0.3~0.4 mm; acceptance: sides &lt;0.5 mm within 4″, top &lt;0.1 mm within 20″\n    用途：配合1米水平尺检测轨接头凹陷——如0.3塞入而0.4不入即间隙0.3~0.4mm；验收：侧面100mm内&lt;0.5mm、上平面500mm内&lt;0.1mm",
+   "warn": "!\n    Surface MUST be dust-free before measuring — dust fakes the reading. Insert with a light drag, never force (blade kinks). Wipe and lightly oil the blades after use.\n      检测前轨面必须清洁无灰尘，否则测量失真；以轻阻力插入，严禁硬塞（折片）；用后擦净并薄涂防锈油。",
+   "specs": [
+    {
+     "k": "Range",
+     "zh": "测量范围",
+     "v": "0.0015″ ~ 0.025″ (0.04 ~ 1.00 mm) 17~20 leaves 片"
+    },
+    {
+     "k": "Blade Length",
+     "zh": "片长",
+     "v": "4″ (100 mm) / 3″ (75 mm) optional 可选"
+    },
+    {
+     "k": "Accuracy",
+     "zh": "精度等级",
+     "v": "Class A (per GB/T 22523 / DIN 227 以检定证书为准)"
+    },
+    {
+     "k": "Marking",
+     "zh": "刻字",
+     "v": "Etched, metric + inch both sides (双面刻字·公英制对照)"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "name": "Automatic Level",
+   "desc": "自动安平水准仪 · WITH STAFF 含标尺",
+   "cls": "MEASURING INSTRUMENT测量器具",
+   "tool": true,
+   "use": "APPLICATION Floor level survey of EVERY column-base point (§5.4) · rack level re-check (§5.9) · base-plate leveling (§5.17). Multi-session readings MUST be converted to ONE datum.\n    柱脚位置水平逐点测量(§5.4) · 货架水平复测(§5.9) · 底板调平(§5.17)；分多次测量必须换算同一基准。",
+   "warn": "!\n    The operator is responsible for instrument custody — others must not touch. Self-check within 98 ft (30 m): deviation over 0.08″ (2 mm) → send to a professional agency for calibration.\n      仪器使用者负看护责任，避免他人接触；30米内自检偏差超2mm（0.08″）须送专业机构校验。",
+   "specs": [
+    {
+     "k": "Magnification",
+     "zh": "放大倍率",
+     "v": "28× ~ 32× telescope 望远镜"
+    },
+    {
+     "k": "Accuracy",
+     "zh": "精度",
+     "v": "±0.079″ per 3,281 ft (±2 mm/km)"
+    },
+    {
+     "k": "Compensator",
+     "zh": "自动补偿",
+     "v": "±15′ magnetic damping 磁阻尼"
+    },
+    {
+     "k": "Standard Kit",
+     "zh": "标准配套",
+     "v": "staff 标尺 + flashlight 手电 (per WI §5.4 / §5.9 / §5.17)"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "name": "Plumb Bob",
+   "desc": "铅垂线（线坠） · PAIR USE 交叉用法",
+   "cls": "MEASURING INSTRUMENT测量器具",
+   "tool": true,
+   "use": "APPLICATION Y-direction plumbness of frames (§5.10) · X-direction both-ends hanging (§5.11) · self-inspection datum (§5.23).\n    货架Y向垂直度调整(§5.10) · X向两端挂线(§5.11) · 自检测量(§5.23)。",
+   "warn": "!\n    Fix the hanger firmly at frame top with the standard value marked; guard against swing and wind; nobody directly under the bob.\n      挂件固定于货架顶部并注明标准值；防摆防风；坠下方严禁站人。",
+   "specs": [
+    {
+     "k": "Weight",
+     "zh": "坠重",
+     "v": "8.8 ~ 17.6 oz (250 ~ 500 g)"
+    },
+    {
+     "k": "Tip",
+     "zh": "尖锥",
+     "v": "replaceable hardened steel 可换淬硬尖"
+    },
+    {
+     "k": "Line",
+     "zh": "吊线",
+     "v": "abrasion-resistant nylon 耐磨尼龙线"
+    },
+    {
+     "k": "Pair Usage",
+     "zh": "交叉用法",
+     "v": "2 bobs crossed back-and-forth 短横梁货架交叉调整 (§5.10.8.3)"
+    }
+   ]
+  },
+  {
+   "n": 21,
+   "name": "Tension Scale",
+   "desc": "拉力称 · 12 kg 量距恒拉力",
+   "cls": "MEASURING INSTRUMENT测量器具",
+   "tool": true,
+   "use": "APPLICATION Snap-line layout (§5.3) and floor-rail set-out (§5.14) — tape tension must be constant, otherwise length readings drift.\n    墨线放样(§5.3)与地轨墨线(§5.14)——钢卷尺量距保持恒定拉力，否则读数漂移。",
+   "warn": "!\n    Do not overload beyond the scale range; read at eye level; zero-check before use.\n      严禁超量程使用；平视读数；使用前归零检查。",
+   "specs": [
+    {
+     "k": "Capacity",
+     "zh": "量程",
+     "v": "26.5 lb (12 kg) per WI §5.3.7.3 / §5.14.7.3"
+    },
+    {
+     "k": "Type",
+     "zh": "形式",
+     "v": "handheld hanging spring scale 手提弹簧秤"
+    },
+    {
+     "k": "Pull Rule",
+     "zh": "拉力规则",
+     "v": "CONSTANT pull on the 164 ft (50 m) tape 量距恒拉力"
+    }
+   ]
+  },
+  {
+   "n": 22,
+   "name": "Rotary Hammer",
+   "desc": "冲击钻（电锤） · “回”-MARKED CERTIFIED",
+   "cls": "POWER TOOL电动工具",
+   "tool": true,
+   "use": "APPLICATION Column-base drilling (§5.5) and floor-rail drilling (§5.15); pilot-bit pre-positioning first for accuracy.\n    柱脚钻孔(§5.5)与地轨钻孔(§5.15)；小钻头先引孔定位。",
+   "warn": "!\n    Soft-rubber cable; check wiring before work; MICRO-SQUAT posture ONLY — sitting / full-squat / one-hand-with-phone forbidden; rebar → tilt ≤15°; trained operators only.\n      软橡胶电缆、作业前检查；必须微蹲姿势，严禁坐姿/蹲姿/玩手机单手操作；遇钢筋倾斜≤15°避开；培训上岗。",
+   "specs": [
+    {
+     "k": "Power",
+     "zh": "功率",
+     "v": "800 ~ 1,100 W"
+    },
+    {
+     "k": "Impact Energy",
+     "zh": "冲击能量",
+     "v": "1.5 ~ 3.0 ft·lbf (2.0 ~ 4.0 J)"
+    },
+    {
+     "k": "Bit Table",
+     "zh": "钻头对照",
+     "v": "M10 anchor → Ø1/2″ bit, hole 4.13″ ± 0.2″ (105±5 mm) · M16 → Ø11/16″ bit, hole 4.92″ ± 0.2″ (125±5 mm)"
+    },
+    {
+     "k": "Depth Control",
+     "zh": "孔深控制",
+     "v": "mark the bit / add stopper 钻头标记或定位装置"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "name": "Industrial Vacuum",
+   "desc": "工业吸尘器 · HOLE CLEANING 孔内清尘",
+   "cls": "POWER TOOL电动工具",
+   "tool": true,
+   "use": "APPLICATION Clean holes and floor after drilling (§5.5.10.9 / §5.15.10.6) — holes must be ABSOLUTELY dust-free before chemical anchors.\n    钻孔后及时清理场地与孔内灰尘(§5.5/§5.15)——化锚种植前孔内必须绝对清洁。",
+   "warn": "!\n    Dust left in the hole drastically cuts resin bond strength; clean the filter regularly to keep suction.\n      孔内残尘会大幅降低胶层锚固力；滤芯定期清灰保持吸力。",
+   "specs": [
+    {
+     "k": "Power",
+     "zh": "功率",
+     "v": "1,200 ~ 1,600 W"
+    },
+    {
+     "k": "Tank",
+     "zh": "容量",
+     "v": "4 ~ 8 gal (15 ~ 30 L)"
+    },
+    {
+     "k": "Nozzle",
+     "zh": "吸嘴",
+     "v": "crevice flat tip 扁嘴缝吸头"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "name": "Caulking Gun",
+   "desc": "植筋胶枪 · 2-COMPONENT 双组分",
+   "cls": "HAND TOOL手持工具",
+   "tool": true,
+   "use": "APPLICATION Chemical anchor planting (§5.6 / §5.16) — inject, then insert the rod with SLOW clockwise rotation; resin must squeeze out, else re-inject.\n    化锚种植(§5.6/§5.16)——注胶后插杆边插边顺时针慢转；胶不外溢需拔出补注。",
+   "warn": "!\n    Goggles and gloves mandatory; keep resin off skin (especially eyes); wipe overflow at once so shims sit flush on the floor.\n      必须佩戴防护眼镜与手套；药剂勿近皮肤（尤其眼睛）；溢胶及时清理保证垫片与地面完全接触。",
+   "specs": [
+    {
+     "k": "Type",
+     "zh": "胶型",
+     "v": "2-component resin 10:1 cartridge 双组分植筋胶"
+    },
+    {
+     "k": "Nozzle",
+     "zh": "胶嘴",
+     "v": "change with EVERY cartridge 换胶必换胶头"
+    },
+    {
+     "k": "First Discharge",
+     "zh": "前段弃用",
+     "v": "discard first ≈5.9″ (15 cm) of resin"
+    },
+    {
+     "k": "Fill Rate",
+     "zh": "注胶量",
+     "v": "≈2/3 hole depth, press relief valve to stop"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "name": "Hand Drill",
+   "desc": "手枪钻 · WITH MIXER 可配搅拌",
+   "cls": "POWER TOOL电动工具",
+   "tool": true,
+   "use": "APPLICATION Tighten anchor nuts with matched socket (§5.16.7.2) · mix grout with stirring tool (§5.22).\n    配套筒拧紧化锚螺母(§5.16) · 配自制搅拌工具拌灌浆料(§5.22)。",
+   "warn": "!\n    Keep cables off forklift paths; hold firmly — torque kick at stall.\n      电源线防叉车碾压；握持牢固防堵转反扭。",
+   "specs": [
+    {
+     "k": "Power",
+     "zh": "功率",
+     "v": "400 ~ 750 W"
+    },
+    {
+     "k": "Chuck",
+     "zh": "夹头",
+     "v": "1/2″ (13 mm) keyed, FWD/REV variable speed"
+    },
+    {
+     "k": "Mixing",
+     "zh": "搅拌用途",
+     "v": "self-made paddle for grouting (§5.22.6.2)"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "name": "Cordless Ratchet Wrench",
+   "desc": "充电棘轮扳手 · INITIAL TIGHTENING 初拧",
+   "cls": "HAND TOOL手持工具",
+   "tool": true,
+   "use": "APPLICATION Frame-docking connection-plate bolts (§5.7.7.3) — 2 units per assembly group.\n    货架对接连接板螺栓紧固(§5.7)，每组2把。",
+   "warn": "!\n    For initial tightening and light duty; final torque per drawing; keep tools OFF traffic paths — forklifts crush them (§5.7.10.7).\n      用于初拧与轻型紧固，终拧按图纸；工具勿放叉车通道，防压坏(§5.7.10.7)。",
+   "specs": [
+    {
+     "k": "Type",
+     "zh": "形式",
+     "v": "cordless 12 V"
+    },
+    {
+     "k": "Torque",
+     "zh": "扭矩",
+     "v": "30 ~ 48 lb-ft (40 ~ 65 N·m)"
+    },
+    {
+     "k": "Drive",
+     "zh": "方头",
+     "v": "3/8″ (9.5 mm)"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "name": "Box-end Wrench",
+   "desc": "梅花扳手 · 12-POINT 双头12角",
+   "cls": "HAND TOOL手持工具",
+   "tool": true,
+   "use": "APPLICATION Frame assembly and docking bolts (§5.7.7.3), 2 per group.\n    货架组装与对接螺栓(§5.7)，每组2把。",
+   "warn": "!\n    Match the nut exactly — slipping rounds the nut; NEVER hammer on the wrench.\n      与螺母规格完全匹配防打滑圆角；严禁用锤敲击扳手。",
+   "specs": [
+    {
+     "k": "Sizes",
+     "zh": "规格",
+     "v": "1/2″ ~ 15/16″ (13 ~ 24 mm)"
+    },
+    {
+     "k": "Design",
+     "zh": "结构",
+     "v": "double-end 12-point 双头12角"
+    }
+   ]
+  },
+  {
+   "n": 28,
+   "name": "Open-end Wrench",
+   "desc": "开口扳手 · MATCHED 调节螺栓匹配",
+   "cls": "HAND TOOL手持工具",
+   "tool": true,
+   "use": "APPLICATION Level re-check nut adjustment (§5.9) · Y/X adjustment (§5.10 / §5.11) · base-plate leveling (§5.17).\n    水平复测调螺母(§5.9) · Y向/X向调整(§5.10/5.11) · 底板调平(§5.17)。",
+   "warn": "!\n    After each adjustment RE-TIGHTEN the nut; insert fully into the nut face before pulling.\n      每次调整后及时锁紧螺母；扳手须完全插入螺母受力面再发力。",
+   "specs": [
+    {
+     "k": "Sizes",
+     "zh": "规格",
+     "v": "M16 adjust nut → 15/16″ (24 mm) · M24 → 1-7/16″ (36 mm) thermite clamps (§5.20.6.1.1)"
+    },
+    {
+     "k": "Set",
+     "zh": "配置",
+     "v": "2 pcs M24 + matched sizes per process"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "name": "Adjustable Wrench",
+   "desc": "活动扳手 · NO.36 12″",
+   "cls": "HAND TOOL手持工具",
+   "tool": true,
+   "use": "APPLICATION Thermite welding mould installation and clamp locking (§5.20).\n    坩埚焊砂模安装与夹具锁紧(§5.20)。",
+   "warn": "!\n    Set the jaw tight on the nut; pull TOWARD the fixed-jaw side; never use as a hammer.\n      活动爪调紧贴合螺母；发力朝固定爪一侧；严禁当锤使用。",
+   "specs": [
+    {
+     "k": "Size",
+     "zh": "规格",
+     "v": "12″ (300 mm), jaw 0 ~ 1-3/8″ (0 ~ 34 mm)"
+    },
+    {
+     "k": "Usage",
+     "zh": "用途",
+     "v": "thermite mould clamp bolts 1 pc per set (§5.20.6.1.1)"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "name": "Sledgehammer",
+   "desc": "方头大锤 · 10 lb 坩埚焊专用",
+   "cls": "HAND TOOL手持工具",
+   "tool": true,
+   "use": "APPLICATION Thermite mould tapping to seat on the base plate (§5.20.7.2) · breaking off cooled moulds.\n    坩埚焊砂模安装轻敲贴合底板(§5.20) · 冷却后砂模敲除。",
+   "warn": "!\n    STEEL hammer is FORBIDDEN on coated / galvanized parts — rubber mallet (CARD 17) only; wear safety glasses.\n      严禁敲打涂层/镀锌构件——涂层件只允许橡皮锤(CARD 17)；佩戴护目镜。",
+   "specs": [
+    {
+     "k": "Weight",
+     "zh": "重量",
+     "v": "10 lb (4.5 kg) per §5.20.6.1.2"
+    },
+    {
+     "k": "Head",
+     "zh": "锤头",
+     "v": "square-face forged steel 方头锻钢"
+    },
+    {
+     "k": "Handle",
+     "zh": "手柄",
+     "v": "hardwood long handle 长木柄"
+    }
+   ]
+  },
+  {
+   "n": 31,
+   "name": "Chain Hoist",
+   "desc": "手拉葫芦 · X-ADJUST X向调整",
+   "cls": "LIFTING MACHINE起重机械",
+   "tool": true,
+   "use": "APPLICATION X-direction frame correction with wire rope (§5.11) — pull to near ±0 and straight · beam/panel hoisting assist (§5.24).\n    配合钢索做货架X向调整(§5.11)拉至接近±0并成直线 · 层板跨梁吊装辅助(§5.24)。",
+   "warn": "!\n    Inspect chain/rope condition and fixing BEFORE use; when taut, apply force SLOWLY and watch the rope — stop on any abnormality; scrap immediately per wear standards.\n      使用前检查链条/钢丝绳状态与固定方式；绷紧后缓慢加力随时观察，异常即停；符合报废标准立即报废。",
+   "specs": [
+    {
+     "k": "Capacity",
+     "zh": "起重量",
+     "v": "3,300 ~ 6,600 lb (1.5 ~ 3 t)"
+    },
+    {
+     "k": "Lift",
+     "zh": "起升高度",
+     "v": "10 ~ 20 ft (3 ~ 6 m)"
+    },
+    {
+     "k": "Chain",
+     "zh": "链条",
+     "v": "G80 alloy steel 合金钢链"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "name": "Wire Rope & Clips",
+   "desc": "钢丝绳（安全母索）+ 绳夹",
+   "cls": "RIGGING GEAR吊装索具",
+   "tool": true,
+   "use": "APPLICATION Horizontal lifeline for racks taller than 7.2 ft (2.2 m) (§5.8) · X-adjustment pulling cable (§5.11).\n    层高超2.2米(7.2英尺)的高空作业安全母索(§5.8) · X向调整牵引钢索(§5.11)。",
+   "warn": "!\n    Check certificate and quality before use; add padding where rope contacts uprights; double hooks alternate — NEVER both off the line; inspect rope/clips/anchors regularly.\n      使用前查合格证与产品质量；与立柱接触处加衬垫防滑坠；双钩交替转移、严禁同时脱挂；定期检查绳夹与固定端。",
+   "specs": [
+    {
+     "k": "Diameter",
+     "zh": "直径",
+     "v": "≥5/16″ (8 mm) galvanized 镀锌 (§5.8.6.5.1)"
+    },
+    {
+     "k": "Height",
+     "zh": "挂设高度",
+     "v": "3.3 ~ 3.9 ft (1.0 ~ 1.2 m) above each beam, sag ≤ span/20 and ≤3.9″ (10 cm)"
+    },
+    {
+     "k": "Clips",
+     "zh": "绳夹",
+     "v": "≥3 pcs, spacing 6~7×Ø, saddle on LOADED side, U-bolt on tail, rope tail ≥5.5″ (140 mm)"
+    },
+    {
+     "k": "Users",
+     "zh": "限用",
+     "v": "ONE person per span 每跨限1人 (§5.8.6.5.6)"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "name": "Electric Winch",
+   "desc": "电动卷扬机 · TOP RAIL 天轨吊装",
+   "cls": "LIFTING MACHINE起重机械",
+   "tool": true,
+   "use": "APPLICATION Top-rail hoisting with the dedicated hanger frame (§5.13) · beam/panel pallet hoisting (§5.24).\n    配天轨专用吊装支架吊天轨(§5.13) · 层板跨梁托盘吊装(§5.24)。",
+   "warn": "!\n    Base must be level, firm and anchored; check power cable / brake / rope ALL qualified before work; a dedicated ground operator watches continuously — stop on any abnormality; lift slowly, violent shaking forbidden.\n      基座平稳牢固+可靠地锚；作业前检查电源线/制动/钢索全部合格；地面专人监护异常即停；吊装缓慢平稳严禁剧烈震动。",
+   "specs": [
+    {
+     "k": "Capacity",
+     "zh": "起重量",
+     "v": "2,200 lb (1 t) × 2 sets (§5.24.5.1)"
+    },
+    {
+     "k": "Pulley Distance",
+     "zh": "卷筒至导向滑轮",
+     "v": "grooved drum >15× drum width; ungrooved >20× (§5.24.7.2.2)"
+    },
+    {
+     "k": "Brake Test",
+     "zh": "试刹车",
+     "v": "pause at 1.6 ft (0.5 m) and verify brake & frame (§5.13.8.5)"
+    },
+    {
+     "k": "Alignment",
+     "zh": "对位",
+     "v": "pulley vertical to drum axis 开口拉板式滑轮禁作导向"
+    }
+   ]
+  },
+  {
+   "n": 34,
+   "name": "Pulley Block",
+   "desc": "起重滑车（滑轮） · GUIDE 导向",
+   "cls": "RIGGING GEAR吊装索具",
+   "tool": true,
+   "use": "APPLICATION Rope direction changes for manual haul (§5.8.9.21) and winch systems (§5.12 / §5.13).\n    人工拉送改向(§5.8)与卷扬机系统导向(§5.12/5.13)。",
+   "warn": "!\n    Inspect the sheave groove and hook latch before use; never overload or side-load.\n      使用前检查轮槽与吊钩闭锁；严禁超载与侧向受力。",
+   "specs": [
+    {
+     "k": "Capacity",
+     "zh": "起重量",
+     "v": "1,100 ~ 2,200 lb (0.5 ~ 1 t)"
+    },
+    {
+     "k": "Types",
+     "zh": "形式",
+     "v": "closed bow / hook top 闭口吊环/吊钩式"
+    },
+    {
+     "k": "Guide Rule",
+     "zh": "导向规则",
+     "v": "pulley vertical to drum axis; open-latch pulleys FORBIDDEN as guides (§5.24.7.2.2)"
+    }
+   ]
+  },
+  {
+   "n": 35,
+   "name": "Hemp Rope",
+   "desc": "麻绳 · MANUAL HAUL 人工拉送",
+   "cls": "RIGGING GEAR吊装索具",
+   "tool": true,
+   "use": "APPLICATION Manual hauling of beams / hanger beams to rack top (§5.8.9.21, §5.12.7.1).\n    人工拉送横梁/吊梁至货架顶部(§5.8/§5.12)——拉横梁者距补横梁立柱5米(16英尺)防坠落伤人。",
+   "warn": "!\n    Discard if frayed, knotted or wet-stiffened; NEVER hoist personnel; keep the rope off sharp edges.\n      破损/打结/受潮变硬即更换；严禁吊人；避免与锐边摩擦。",
+   "specs": [
+    {
+     "k": "Diameter",
+     "zh": "直径",
+     "v": "1/2″ ~ 3/4″ (12 ~ 20 mm)"
+    },
+    {
+     "k": "Length",
+     "zh": "长度",
+     "v": "per task — full ground-to-top haul 通长配置"
+    },
+    {
+     "k": "Pull Position",
+     "zh": "拉站位",
+     "v": "puller 16 ft (5 m) from the column being filled (§5.8.9.21)"
+    }
+   ]
+  },
+  {
+   "n": 36,
+   "name": "Lifting Foot",
+   "desc": "吊装支脚 · RACK-SPECIFIC 插入式",
+   "cls": "RIGGING GEAR吊装索具",
+   "tool": true,
+   "use": "APPLICATION Prevent coating damage and floor scratching during frame hoisting (§5.8.9.15).\n    货架片吊装时防止涂层磨损与地面刮伤(§5.8)。",
+   "warn": "!\n    Install BEFORE the frame leaves the ground; check the fit at every lift; remove only after the frame is secured.\n      货架离地前装好；每次吊装检查配合；落位固定后方可取出。",
+   "specs": [
+    {
+     "k": "Type",
+     "zh": "形式",
+     "v": "rack-specific insert — slides into the upright bottom 货架专用插入式"
+    },
+    {
+     "k": "Installation",
+     "zh": "安装",
+     "v": "fitted while rigging the sling (§5.8.9.15.1)"
+    },
+    {
+     "k": "Coverage",
+     "zh": "数量",
+     "v": "BOTH uprights for beam-with / upright lifts; contact side only for side-lay bare-column lifts"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "name": "Installation Jig Cart",
+   "desc": "安装工装车 · WITH SLEEPERS 点枕木",
+   "cls": "INSTALLATION TOOLING安装工装",
+   "tool": true,
+   "use": "APPLICATION Frame docking on same-height carts (§5.7.10.11) · hardware staging · floor-rail transport.\n    货架片同高对接(§5.7) · 五金配件转运 · 地轨搬运。",
+   "warn": "!\n    Coating protection is the whole point — direct ground contact chips paint and deforms parts; load gently and evenly.\n      核心是涂层保护——直接落地会掉漆变形；轻拿轻放均匀受力。",
+   "specs": [
+    {
+     "k": "Quantity",
+     "zh": "数量",
+     "v": "4 ~ 6 carts per assembly area (§5.7.7.1)"
+    },
+    {
+     "k": "Rail Version",
+     "zh": "地轨型",
+     "v": "dedicated shaped cart 定型地轨工装车 (§5.17.5.2.3)"
+    },
+    {
+     "k": "Sleepers",
+     "zh": "枕木规则",
+     "v": "ALL parts & finished frames on sleepers/carts — NEVER on the ground (§5.7.10.3)"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "name": "Angle Grinder",
+   "desc": "角磨机 · BEVEL 坡口",
+   "cls": "POWER TOOL电动工具",
+   "tool": true,
+   "use": "APPLICATION Rail-head bevel ≈0.59″ (15 mm) before joint welding (§5.19.8.1) · joint touch-up grinding (§5.21).\n    接头焊接前轨头打磨约15毫米坡口(§5.19) · 接头研磨修整(§5.21)。",
+   "warn": "!\n    Face shield + goggles; clear flammables within 2 m (6.6 ft) and have an extinguisher; disc guard in place; NEVER side-load a cutting disc.\n      面罩+护目镜；2米内清易燃物并配灭火器；护罩齐全；切割片严禁侧向受力。",
+   "specs": [
+    {
+     "k": "Power",
+     "zh": "功率",
+     "v": "800 ~ 1,200 W"
+    },
+    {
+     "k": "Disc",
+     "zh": "砂轮",
+     "v": "4 ~ 5″ (100 ~ 125 mm) cutting / grinding"
+    },
+    {
+     "k": "Speed",
+     "zh": "转速",
+     "v": "≈11,000 rpm"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "name": "Rail Grinding Machine",
+   "desc": "磨轨机 · JOINT GRINDING 接头研磨",
+   "cls": "POWER TOOL电动工具",
+   "tool": true,
+   "use": "APPLICATION Joint grinding acceptance — sides &lt;0.02″ (0.5 mm) within 3.9″ (100 mm); top &lt;0.004″ (0.1 mm) within 20″ (500 mm) (§5.21).\n    接头研磨验收——侧面100mm内",
+   "warn": "!\n    Wheel lowers SLOWLY, light push, alternate passes across the joint; NEVER force down or push-pull (§5.21.8.2/8.3); surface must be dust-free before the feeler check.\n      砂轮缓慢下降轻推、接头两端来回交替研磨；严禁强行下压与强行推拉(§5.21)；塞尺检测前轨面必须无尘。",
+   "specs": [
+    {
+     "k": "Type",
+     "zh": "类型",
+     "v": "dedicated rail grinder 侧面+上平面双用"
+    },
+    {
+     "k": "Disc",
+     "zh": "砂轮",
+     "v": "Ø6 ~ 8″ (150 ~ 200 mm)"
+    },
+    {
+     "k": "Setup",
+     "zh": "安装",
+     "v": "mounted stable for smooth travel (§5.21.8.1)"
+    }
+   ]
+  },
+  {
+   "n": 40,
+   "name": "Welding Machine",
+   "desc": "电焊机 · RAIL JOINT 接头焊接",
+   "cls": "WELDING EQUIPMENT焊接设备",
+   "tool": true,
+   "use": "APPLICATION Rail joint manual welding — ONE pass, no long pauses; full weld without porosity (§5.19.8.4).\n    地轨接头手工焊接——一次完成严禁长时间暂停，焊道饱满无气孔(§5.19)。",
+   "warn": "!\n    Certified welder; flexible rubber cable; electrodes per drawing spec; 2 m clear of flammables + extinguisher + fire watch; face shield on.\n      焊工持证；软橡胶电缆；焊条符合图纸；2米内清易燃物+灭火器+监护人；佩戴防护面罩。",
+   "specs": [
+    {
+     "k": "Current",
+     "zh": "电流",
+     "v": "250 ~ 400 A inverter DC 逆变直流"
+    },
+    {
+     "k": "Kit",
+     "zh": "配套",
+     "v": "electrode leads 焊把线 + quench bucket 保温桶 (§5.19.6.3)"
+    },
+    {
+     "k": "Copper Mould",
+     "zh": "铜模",
+     "v": "1 pair for copper-mould joints (§5.19.6.4)"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "name": "IR Thermometer",
+   "desc": "红外测温枪 · PRE/POST-HEAT 温控",
+   "cls": "MEASURING INSTRUMENT测量器具",
+   "tool": true,
+   "use": "APPLICATION Verify preheat ≈392 ℉ (200 ℃) before welding · post-weld ≈1,472 ℉ (800 ℃) until the rail is FULLY red, then lime / blanket slow cooling (§5.19.8.5).\n    焊前预热约200℃确认 · 焊后加温约800℃至地轨完全红透再保温缓冷(§5.19)。",
+   "warn": "!\n    Aim at the rail-head bottom / web; visual check (bottom red, mould belly white) requires face shield + goggles — burn hazard.\n      测温点取轨头底部/腹部；肉眼观察发红发白必须戴面罩护目防高温灼伤(§5.20.7.4.4)。",
+   "specs": [
+    {
+     "k": "Range",
+     "zh": "量程",
+     "v": "-58 ~ 1,472 ℉ (-50 ~ 800 ℃) (§5.19.6.4)"
+    },
+    {
+     "k": "Accuracy",
+     "zh": "精度",
+     "v": "±2% of reading"
+    },
+    {
+     "k": "Emissivity",
+     "zh": "发射率",
+     "v": "set to steel ≈0.95 钢面设定"
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "name": "Oxy-Propane Torch",
+   "desc": "氧丙烷加热炬 · PREHEAT & POST-HEAT",
+   "cls": "WELDING EQUIPMENT焊接设备",
+   "tool": true,
+   "use": "APPLICATION Joint preheat ≈392 ℉ (200 ℃) (§5.19) · thermite preheat and post-weld heating to ≈1,472 ℉ (800 ℃), then lime / thermal blanket slow cooling (§5.20).\n    接头预热约200℃(§5.19) · 坩埚焊预热与焊后加温约800℃后石灰粉/保温毯缓冷(§5.20)。",
+   "warn": "!\n    Cylinders ≥16 ft (5 m) apart and ≥33 ft (10 m) from the operation, secured anti-tip; NEVER pour water into the slag tray — boiling splash burns; hot parts with pry bars, no bare hands.\n      气瓶间距≥5米、距操作区≥10米并固定防倾倒；接渣斗严禁倒水防沸水飞溅；高温件用撬棍取放不得徒手。",
+   "specs": [
+    {
+     "k": "Pressure",
+     "zh": "压力",
+     "v": "propane 218 psi (1.5 MPa) / oxygen 290 psi (2 MPa) (§5.20.7.4.1)"
+    },
+    {
+     "k": "Flame",
+     "zh": "火焰",
+     "v": "≈2 cm white tip with O₂ 白焰"
+    },
+    {
+     "k": "Preheat",
+     "zh": "预热",
+     "v": "5 ~ 8 min — rail bottom red, mould belly white"
+    },
+    {
+     "k": "Sequence",
+     "zh": "顺序",
+     "v": "propane FIRST, then oxygen 先丙烷后氧气"
+    }
+   ]
+  },
+  {
+   "n": 43,
+   "name": "Thermite Welding Kit",
+   "desc": "坩埚焊具套件 · ALUMINOTHERMIC 铝热焊",
+   "cls": "WELDING EQUIPMENT焊接设备",
+   "tool": true,
+   "use": "APPLICATION Rail joint aluminothermic welding (§5.20) — seal both sides then CROSS-CHECK each other; iron water into the slag tray = success.\n    地轨接头铝热焊接(§5.20)——封箱后两人对调互检；铁水流入接渣斗即成功。",
+   "warn": "!\n    Cracked clay = re-seal (blow-out ruins the joint); trim 3~5 min after pour — too early cracks the weld; failure → cut the damaged end and re-weld (huge waste).\n      封箱开裂必须重新封箱（冲爆致焊接失败）；入斗后3~5分钟拆模推瘤，过早会裂；失败须切割损坏端头二次焊接，浪费极大。",
+   "specs": [
+    {
+     "k": "Per Joint",
+     "zh": "每接头",
+     "v": "sand mould 砂模 ×1 · crucible 坩埚桶 ×1 · iron powder 铁砂 · match 高温火柴 · sealing clay 封箱泥 · slag tray 接渣斗 · trimmer 推瘤机 (§5.20.7.3)"
+    },
+    {
+     "k": "Joint Gap",
+     "zh": "接缝",
+     "v": "0.87 ~ 0.98″ (22 ~ 25 mm), raised +0.08~0.12″ (+2~3 mm); ≥5.9″ (150 mm) from plate edge"
+    },
+    {
+     "k": "Pressures",
+     "zh": "压力",
+     "v": "propane 1.5 / oxygen 2 MPa"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "name": "Demolition Hammer",
+   "desc": "电镐 · FLOOR ROUGHING 打毛",
+   "cls": "POWER TOOL电动工具",
+   "tool": true,
+   "use": "APPLICATION Roughen the floor until the original surface is invisible before grouting (§5.22.9.1) — better cement bonding.\n    灌浆前地面打毛至看不到原有表层(§5.22)，利于水泥结合。",
+   "warn": "!\n    Dust mask + goggles; control depth — do not strike rebars; keep the cable behind the operator.\n      佩戴防尘口罩与护目镜；控制打毛深度勿伤钢筋；电源线置于身后。",
+   "specs": [
+    {
+     "k": "Power",
+     "zh": "功率",
+     "v": "900 ~ 1,500 W"
+    },
+    {
+     "k": "Impact Energy",
+     "zh": "冲击能量",
+     "v": "6 ~ 11 ft·lbf (8 ~ 15 J)"
+    },
+    {
+     "k": "Bits",
+     "zh": "镐钎",
+     "v": "flat chisel / point 扁凿/尖镐"
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "name": "Full-body Harness",
+   "desc": "五点式安全带 · DOUBLE-HOOK 双钩",
+   "cls": "PPE劳保用品",
+   "tool": true,
+   "use": "APPLICATION ALL elevated work — frame hoisting (§5.8) · connector installation (§5.11.9.1) · top rail (§5.13) · self-inspection (§5.23).\n    全部登高作业——货架吊装(§5.8) · 连接件安装(§5.11) · 天轨(§5.13) · 自检(§5.23)。",
+   "warn": "!\n    Check validity and hook condition at mobilization (§5.2.3); attach HIGH, work LOW; lanyard on the lifeline above waist level.\n      进场前检查有效期与挂钩完好(§5.2)；高挂低用；挂绳挂于腰部上方母索。",
+   "specs": [
+    {
+     "k": "Type",
+     "zh": "形式",
+     "v": "5-point full body, dorsal D-ring 五点式背挂"
+    },
+    {
+     "k": "Hooks",
+     "zh": "挂钩",
+     "v": "double large hooks — alternate transfer, NEVER both off (§5.8.6.5.10)"
+    },
+    {
+     "k": "Anchor",
+     "zh": "挂点",
+     "v": "≥5,000 lb (22 kN) per person lifeline / beam / designated anchor · OSHA 1926.502"
+    },
+    {
+     "k": "Rule",
+     "zh": "用则",
+     "v": "one-step-one-hook 一步一挂扣"
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "name": "Fire Extinguisher",
+   "desc": "灭火器 · HOT WORK 动火必配",
+   "cls": "SAFETY EQUIPMENT消防器材",
+   "tool": true,
+   "use": "APPLICATION Hot-work fire protection across all welding / grinding processes.\n    焊接/研磨等动火作业全过程消防保障。",
+   "warn": "!\n    Hot-work rules: flammables cleared within 2 m (6.6 ft); gas cylinders ≥16 ft (5 m) apart and ≥33 ft (10 m) from flame, secured upright; fire watch stays until cool-down.\n      动火规范：2米内清易燃物；气瓶间距≥5米、距明火≥10米直立固定；监护人须留守至冷却。",
+   "specs": [
+    {
+     "k": "Type",
+     "zh": "类型",
+     "v": "ABC dry powder 4 ~ 8.8 lb (2 ~ 4 kg) portable"
+    },
+    {
+     "k": "Placement",
+     "zh": "配置点",
+     "v": "EVERY hot-work point — welding §5.19.5.5 · thermite §5.20.5.5 · grinding §5.21.5.4 · top rail §5.27.5.6"
+    },
+    {
+     "k": "Watch",
+     "zh": "监护",
+     "v": "fire watch on position during hot work 动火监护在位"
+    }
+   ]
+  }
+ ],
+ "steps": [
+  {
+   "idx": 0,
+   "code": "5.1",
+   "name": "现场踏勘作业指导书",
+   "cat": "基础放线",
+   "color": "#185fa5",
+   "bg": "#f2f7fd"
+  },
+  {
+   "idx": 1,
+   "code": "5.2",
+   "name": "进场前准备作业指导书",
+   "cat": "基础放线",
+   "color": "#185fa5",
+   "bg": "#f2f7fd"
+  },
+  {
+   "idx": 2,
+   "code": "5.3",
+   "name": "墨线（放样）作业指导书",
+   "cat": "基础放线",
+   "color": "#185fa5",
+   "bg": "#f2f7fd"
+  },
+  {
+   "idx": 3,
+   "code": "5.4",
+   "name": "地面水平测量作业指导书",
+   "cat": "基础放线",
+   "color": "#185fa5",
+   "bg": "#f2f7fd"
+  },
+  {
+   "idx": 4,
+   "code": "5.5",
+   "name": "柱脚钻孔作业指导书",
+   "cat": "基础放线",
+   "color": "#185fa5",
+   "bg": "#f2f7fd"
+  },
+  {
+   "idx": 5,
+   "code": "5.6",
+   "name": "化学锚栓种植作业指导书",
+   "cat": "基础放线",
+   "color": "#185fa5",
+   "bg": "#f2f7fd"
+  },
+  {
+   "idx": 6,
+   "code": "5.28",
+   "name": "沉降监测点作业指导书",
+   "cat": "基础放线",
+   "color": "#185fa5",
+   "bg": "#f2f7fd"
+  },
+  {
+   "idx": 7,
+   "code": "5.7",
+   "name": "货架片组装对接作业指导书",
+   "cat": "主体安装",
+   "color": "#0f6e56",
+   "bg": "#f0f8f5"
+  },
+  {
+   "idx": 8,
+   "code": "5.8",
+   "name": "货架片吊装作业指导书",
+   "cat": "主体安装",
+   "color": "#0f6e56",
+   "bg": "#f0f8f5"
+  },
+  {
+   "idx": 9,
+   "code": "5.9",
+   "name": "货架水平调整作业指导书",
+   "cat": "主体安装",
+   "color": "#0f6e56",
+   "bg": "#f0f8f5"
+  },
+  {
+   "idx": 10,
+   "code": "5.10",
+   "name": "货架Y向调整作业指导书",
+   "cat": "主体安装",
+   "color": "#0f6e56",
+   "bg": "#f0f8f5"
+  },
+  {
+   "idx": 11,
+   "code": "5.11",
+   "name": "货架X向调整作业指导书",
+   "cat": "主体安装",
+   "color": "#0f6e56",
+   "bg": "#f0f8f5"
+  },
+  {
+   "idx": 12,
+   "code": "5.12",
+   "name": "吊梁安装作业指导书",
+   "cat": "主体安装",
+   "color": "#0f6e56",
+   "bg": "#f0f8f5"
+  },
+  {
+   "idx": 13,
+   "code": "5.24",
+   "name": "跨梁、层板安装作业指导书",
+   "cat": "主体安装",
+   "color": "#0f6e56",
+   "bg": "#f0f8f5"
+  },
+  {
+   "idx": 14,
+   "code": "5.23",
+   "name": "货架、天地轨自检数据提交作业指导书",
+   "cat": "主体安装",
+   "color": "#0f6e56",
+   "bg": "#f0f8f5"
+  },
+  {
+   "idx": 15,
+   "code": "5.13",
+   "name": "天轨安装作业指导书",
+   "cat": "轨道与收尾",
+   "color": "#ba7517",
+   "bg": "#fdf6ec"
+  },
+  {
+   "idx": 16,
+   "code": "5.27",
+   "name": "天轨调整、焊接作业指导书",
+   "cat": "轨道与收尾",
+   "color": "#ba7517",
+   "bg": "#fdf6ec"
+  },
+  {
+   "idx": 17,
+   "code": "5.14",
+   "name": "地轨墨线作业指导书",
+   "cat": "轨道与收尾",
+   "color": "#ba7517",
+   "bg": "#fdf6ec"
+  },
+  {
+   "idx": 18,
+   "code": "5.15",
+   "name": "地轨钻孔作业指导书",
+   "cat": "轨道与收尾",
+   "color": "#ba7517",
+   "bg": "#fdf6ec"
+  },
+  {
+   "idx": 19,
+   "code": "5.16",
+   "name": "地轨化学锚栓种植作业指导书",
+   "cat": "轨道与收尾",
+   "color": "#ba7517",
+   "bg": "#fdf6ec"
+  },
+  {
+   "idx": 20,
+   "code": "5.17",
+   "name": "地轨底板水平调整作业指导书",
+   "cat": "轨道与收尾",
+   "color": "#ba7517",
+   "bg": "#fdf6ec"
+  },
+  {
+   "idx": 21,
+   "code": "5.18",
+   "name": "地轨直线度调整作业指导书",
+   "cat": "轨道与收尾",
+   "color": "#ba7517",
+   "bg": "#fdf6ec"
+  },
+  {
+   "idx": 22,
+   "code": "5.19",
+   "name": "地轨接头焊接作业指导书",
+   "cat": "轨道与收尾",
+   "color": "#ba7517",
+   "bg": "#fdf6ec"
+  },
+  {
+   "idx": 23,
+   "code": "5.20",
+   "name": "地轨接头坩埚焊接作业指导书",
+   "cat": "轨道与收尾",
+   "color": "#ba7517",
+   "bg": "#fdf6ec"
+  },
+  {
+   "idx": 24,
+   "code": "5.21",
+   "name": "地轨接头研磨作业指导书",
+   "cat": "轨道与收尾",
+   "color": "#ba7517",
+   "bg": "#fdf6ec"
+  },
+  {
+   "idx": 25,
+   "code": "5.22",
+   "name": "地轨及柱脚水泥浇灌作业指导书",
+   "cat": "轨道与收尾",
+   "color": "#ba7517",
+   "bg": "#fdf6ec"
+  },
+  {
+   "idx": 26,
+   "code": "5.25",
+   "name": "货架、天轨整体复测作业指导书",
+   "cat": "轨道与收尾",
+   "color": "#ba7517",
+   "bg": "#fdf6ec"
+  },
+  {
+   "idx": 27,
+   "code": "5.26",
+   "name": "报检作业指导书",
+   "cat": "轨道与收尾",
+   "color": "#ba7517",
+   "bg": "#fdf6ec"
+  },
+  {
+   "idx": 28,
+   "code": "5.29",
+   "name": "立体库检测规范",
+   "cat": "轨道与收尾",
+   "color": "#ba7517",
+   "bg": "#fdf6ec"
+  },
+  {
+   "idx": 29,
+   "code": "5.30",
+   "name": "项目完工检查作业指导书",
+   "cat": "轨道与收尾",
+   "color": "#ba7517",
+   "bg": "#fdf6ec"
+  }
+ ],
+ "stepTools": {
+  "5.1": [
+   10
+  ],
+  "5.2": [
+   1,
+   2,
+   19,
+   45
+  ],
+  "5.3": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   21
+  ],
+  "5.4": [
+   19
+  ],
+  "5.5": [
+   22,
+   23
+  ],
+  "5.6": [
+   19,
+   24
+  ],
+  "5.28": [
+   1,
+   2,
+   3,
+   5,
+   16,
+   19,
+   21
+  ],
+  "5.7": [
+   9,
+   10,
+   13,
+   26,
+   27,
+   37
+  ],
+  "5.8": [
+   7,
+   9,
+   10,
+   13,
+   32,
+   34,
+   35,
+   36,
+   45
+  ],
+  "5.9": [
+   19,
+   28
+  ],
+  "5.10": [
+   20,
+   28
+  ],
+  "5.11": [
+   13,
+   20,
+   31,
+   32,
+   34,
+   35,
+   45
+  ],
+  "5.12": [
+   9,
+   34,
+   35
+  ],
+  "5.24": [
+   7,
+   12,
+   32,
+   33,
+   34
+  ],
+  "5.23": [
+   1,
+   19,
+   20
+  ],
+  "5.13": [
+   33,
+   34,
+   35
+  ],
+  "5.27": [
+   1,
+   13,
+   30,
+   38,
+   40,
+   46
+  ],
+  "5.14": [
+   1,
+   2,
+   3,
+   4,
+   21,
+   43
+  ],
+  "5.15": [
+   22,
+   23
+  ],
+  "5.16": [
+   13,
+   24,
+   25
+  ],
+  "5.17": [
+   16,
+   19,
+   28
+  ],
+  "5.18": [
+   1,
+   13
+  ],
+  "5.19": [
+   38,
+   39,
+   40,
+   41,
+   46
+  ],
+  "5.20": [
+   13,
+   19,
+   28,
+   29,
+   43,
+   46
+  ],
+  "5.21": [
+   16,
+   18,
+   38,
+   39,
+   46
+  ],
+  "5.22": [
+   22,
+   25,
+   44
+  ],
+  "5.25": [
+   3,
+   45
+  ],
+  "5.29": [
+   1,
+   2,
+   5,
+   16,
+   19,
+   21
+  ],
+  "5.30": [
+   3,
+   13,
+   45
+  ]
+ },
+ "catFallback": {
+  "基础放线": [
+   1,
+   2,
+   19
+  ],
+  "主体安装": [
+   9,
+   10,
+   13,
+   45
+  ],
+  "轨道与收尾": [
+   13,
+   38,
+   40,
+   46
+  ]
+ },
+ "cats": [
+  {
+   "name": "基础放线",
+   "color": "#185fa5",
+   "bg": "#f2f7fd"
+  },
+  {
+   "name": "主体安装",
+   "color": "#0f6e56",
+   "bg": "#f0f8f5"
+  },
+  {
+   "name": "轨道与收尾",
+   "color": "#ba7517",
+   "bg": "#fdf6ec"
+  }
+ ]
+}
